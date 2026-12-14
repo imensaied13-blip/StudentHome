@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="fond">#E6F4EA</color>
+    <color name="vert">#2E7D4F</color>
+    <color name="vert_fonce">#1F5B38</color>
+    <color name="texte">#12301F</color>
+    <color name="texte_sec">#3C5A48</color>
+    <color name="bordure">#9DBFA9</color>
+    <color name="jaune">#FCE7B2</color>
+    <color name="blanc">#FFFFFF</color>
+</resources>

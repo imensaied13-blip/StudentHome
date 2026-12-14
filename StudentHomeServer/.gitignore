@@ -1,0 +1,20 @@
+# Secrets (JAMAIS sur Git)
+.env
+
+# Node
+node_modules/
+
+# Android
+.gradle/
+.idea/
+build/
+captures/
+.cxx/
+.externalNativeBuild/
+local.properties
+*.iml
+*.apk
+
+# Windows / Mac
+.DS_Store
+Thumbs.db
